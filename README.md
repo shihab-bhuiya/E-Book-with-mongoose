@@ -5,7 +5,7 @@ E-Lib is a backend API for managing users and books. It is built with Node.js, E
 ## Features
 
 - User management API
-- Book management API
+- Book management API 
 - MongoDB integration with Mongoose
 - Centralized error handling
 - JSON request/response support
